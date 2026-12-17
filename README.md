@@ -41,13 +41,13 @@ void loop() {
   while (i > 0) {
 
     // Släcker LED-lampan
-    digitalWrite(LED_BUILTIN, LOW);
+    digitalWrite(LED_BUILTIN, HIGH);
 
     // Väntar 50 millisekunder
     delay(myDelay);
 
     // Tänder LED-lampan
-    digitalWrite(LED_BUILTIN, HIGH);
+    digitalWrite(LED_BUILTIN, LOW);
 
     // Minskar räknaren med 1
     i--;
